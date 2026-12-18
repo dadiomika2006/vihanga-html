@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+</head>
+<body>
+    <form method="POST">
+        <h3>1.Personal Information</h3><br>
+
+        <label for="fname">Firstname:</label>
+        <input type="text" name="fname"id="fname" placeholder="Enter your first name"required value=""><br><br>
+
+        <label for="lname">Lasttname:</label>
+        <input type="text" name="lname"id="lname" placeholder="Enter your last name"required value=""><br><br>
+
+        <label for="DOB">Date of Birth:</label>
+        <input type="date" name="DOB"id="DOB"required value=""><br><br>
+
+        <label for="gender">Gender:</label>                            
+        <input type="radio"name="gender" value="male">male
+        <input type="radio"name="gender" value="female">female
+        <input type="radio"name="gender" value="other">other<br><br>
+
+        <label for="Aadhaar">AadhaarNo.:</label>
+        <input type="number" name="Aadhaar"id="Aadhaar" placeholder="Enter your Aadhaar No." pattern="[0-9]"maxlength="12" required value=""><br><br>
+
+        <label for="picture">student Photograph:</label>
+        <input type="file" name="picture"id="picture" placeholder="Enter your passport size photo"  accept="image/jpeg" value=""required value=""><br><br>
+
+        <h3>2.Parent Information</h3><br>
+
+        <label for="faname">Father's name:</label>
+        <input type="text" name="faname"id="faname" placeholder="Enter your father's name"required value=""><br><br>
+
+        <label for="mname">Mother's name:</label>
+        <input type="text" name="mname"id="mname" placeholder="Enter your Mother's name"required value=""><br><br>
+
+        <label for="focc">Father's Occupation:</label>
+        <input type="text" name="focc"id="focc" required value=""><br><br>
+
+        <label for="mocc">Mother's Occupation:</label>
+        <input type="text" name="mocc"id="mocc"required><br><br>
+
+        <label for="number">Parent/Guardian Contact No.:</label>
+        <input type="tel" id="number" pattern="[0-9]{10}" maxlength="10" value="" required><br><br>
+
+        <label for="income">Annual Income(optional):</label>
+        <input type="number" name="income" id="income" value=""><br><br>
+
+        <h3>3.Contact Information</h3>
+
+        <label for="num">Student Mobile Number:</label>
+        <input type="tel" name="num" id="num" required value=""><br><br>
+
+        <label for="email">Enter your email:</label>
+        <input type="email" name="email" id="email"value=""required><br><br>
+
+        <label >Full Address:</label>
+        <textarea rows="3" cols="30" placeholder="Enter your full address" required></textarea><br><br>
+
+        <label for="state">State:</label>
+        <Select id="state" name="state" required>
+            <option value="">select state</option>
+            <option value="AP">Andhra Pradesh</option>
+            <option value="AP">Telangana</option>
+            <option value="AP">Tamilnadu</option>
+        </Select><br><br>
+
+
+        <label for="dist">District:</label>
+        <input type="text" name="dist"id="dist" placeholder="Enter district" value="" required><br><br>
+
+        <label for="mandal">Mandal:</label>
+        <input type="text" name="mandal"id="mandal" placeholder="Enter mandal" value="" required><br><br>
+
+        <label for="VL">Village/Town:</label>
+        <select id="VL" name="village/town" >
+            <option value="village">village</option>
+            <option value="town">Town</option>
+        </select><br><br>
+
+        <label for="pin">PINCODE:</label>
+        <input type="number" name="pin"id="pin" placeholder="Enter PINCODE" value="" required><br><br>
+
+        <h3>4.Admission Details:</h3>
+
+        <label for="admission">Admission type:</label>
+        <select id="admission" name="admission">
+            <option value="Admission Type">--Admission Type--</option>
+            <option value="Convenor">Convenor</option>
+            <option value="Managementr">Managementr</option>
+        </select><br><br>
+
+        <label for="bof">Branch Opted For:</label>
+        <input type="text" name="bof"id="bof" value="" required><br><br>
+
+        <label for="sof"> Second Branch Preference(Optional)-</label>
+        <input type="text" name="sof"id="sof" value=""><br><br>
+
+        <label for="year">Academic Year: </label>
+        <input type="number" name="year" id="year"minlength="4" maxlength="4" value=""><br><br>
+
+
+        <h3>5.Declaration:</h3>
+        <label for="declaration">Student Declaration:</label><br>
+        <textarea rows="5" cols="50"placeholder="Student declaration" required value=""></textarea><br><br>
+
+        <label for="consent">Consent:</label>
+        <input type="checkbox" id="consent" value="">Parent
+        <input type="checkbox" id="consent" value="">Guardian<br><br>
+
+        <label for="date">Date of Application:</label>
+        <input type="date" id="date" name="date"required value=""><br><br>
+
+        <input type="submit"name="submit" id="login"  value="submit">
+    </form>
+    
+</body>
+</html>
