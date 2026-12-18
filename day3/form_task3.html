@@ -5,40 +5,47 @@
 </head>
 <body>
     <form method="post">
-        <h3 align="center">Personal Information</h3>
-        <table align="center">
+        
+        <table >
+            
+            <tr>
+                <th><h3>1.Personal Information: </h3></th>
+            </tr>  
             <tr>
                 <td>First Name:</td>
-                <td><input type="text" name="FirstName" id="FirstName" placeholder="Enter your First Name" value="" required></td>
+                <td ><input type="text" name="first_name" id="first_name" placeholder="Enter your First Name" value="" required></td>
             </tr>
             <tr>
                 <td>Last Name:</td>
-                <td><input type="text" name="last name" id="last name" placeholder="Enter your Last Name" value=""  required></td>
+                <td ><input type="text" name="last_name" id="last_name" placeholder="Enter your Last Name" value=""  required></td>
             </tr>
             <tr>
                 <td>Date of Birth:</td>
-                <td><input type="date" name="birth" id="birth" required></td>
+                <td ><input type="date" name="birth" id="birth" required></td>
             </tr>
             <tr>
-                <td><label for="gender">Gender:</label><br></td>
+                <td ><label for="gender">Gender:</label><br></td>
                 <td><label for="male"><input type="radio" id="male" name="gender" value="male">Male</label>
                 <label for="female"><input type="radio" id="female" name="gender" value="female">Female</label>
                 <label for="other"><input type="radio" id="other" name="gender" value="other">Other</label>
                 </td>
             </tr>
             <tr>
-                <td><label for="aadhar">Aadhaar Number:</label></td>
-                <td><input type="number" max="12" id="aadhar" name="aadhar" value="" placeholder="Enter your Aadhaar Number" required></td>
+                <td><label for="aadhaar">Aadhaar Number:</label></td>
+                <td><input type="number" max="12" id="aadhaar" name="aadhaar" value="" placeholder="Enter your Aadhaar Number" required></td>
             </tr>
             <tr>
                 <td><label for="image">Student Photograph:</label></td>
                 <td><input type="file" name="image" id="image" accept="image/jpeg"  required>
                 </td>
             </tr>
-        </table>
-        <h3 align="center">Parent Information</h3>
-        <table align="center">
+       
+            
+       
             <tr>
+                <th><h3 >2.Parent Information</h3></th>
+            </tr>
+            <tr> 
                 <td><label for="fname">Father's Name:</label></td>
                 <td><input type="text" name="fname" id="fname" placeholder="Enter your Father's Name" value=""  required></td>
             </tr>
@@ -63,12 +70,15 @@
                 <td><label for="income">Annual Family Income (Optional):</label></td>
                 <td><input type="number" name="income" id="income" placeholder="Enter Income" value=""></td>
             </tr>
-        </table>
-        <h3 align="center">Contact Information</h3>
-        <table align="center">
+        
+        
+        
             <tr>
-                <td><label for="sphn">Student Mobile Number:</label></td>
-                <td><input type="tel" name="sphn" id="sphn" placeholder="Enter Contact Number" max="10" value="" required></td>
+                <th><h3>3.Contact Information</h3></th>
+            </tr>
+            <tr>
+                <td><label for="smn">Student Mobile Number:</label></td>
+                <td><input type="tel" name="smn" id="smn" placeholder="Enter Contact Number" max="10" value="" required></td>
             </tr>
             <tr>
                 <td><label for="email">Email Address:</label></td>
@@ -100,15 +110,18 @@
                 <td><select id=vt value="">
                     <option id="vt" value="">Village</option>
                     <option id="vt" value="">Town</option>
-                </select>/td>
+                </select></td>
             </tr>
             <tr>
                 <td><label for="pin">PIN Code:</label></td>
                 <td><input type="number" id="pin" name="pin" minlength="6" maxlength="6" placeholder="Enter your PIN Code" value="" required></td>
             </tr>
-        </table>
-        <h3 align="center">Admission Details</h3>
-        <table align="center">
+        
+       
+        
+            <tr>
+                 <th><h3 >4.Admission Details</h3></th>
+            </tr>
             <tr>
                 <td><label for="admission">Admission Type:</label></td>
                 <td><select name="admission" id="admission" required>
@@ -127,10 +140,13 @@
                 <td><label for="year">Academic Year:</label></td>
                 <td><input type="number" id="year" name="year" minlength="4" maxlength="4" placeholder="Enter Academic Year" value="" required></td>
             </tr>
-        </table>
-        <h3 align="center">Declaration</h3>
-        <table align="center">
+        
+        
+        
             <tr>
+                <th><h3>5.Declaration</h3></th>
+            </tr> 
+            <tr>   
                 <td><label for="declaration">Student Declaration: </label></td>
                 <td><textarea rows="3" cols="30" value=""></textarea></td>
             </tr>
@@ -143,7 +159,7 @@
             <tr>
                 <td><label for="date">Date of Application:</label></td>
                 <td><input type="date" name="date" id="date" required></td>
-            </tr>
+            </tr><br><br>
             <tr>
                 <td><input type="submit" name="login" id="login" value="Submit"></td>
             </tr>
