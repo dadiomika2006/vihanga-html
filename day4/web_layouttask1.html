@@ -1,0 +1,1002 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+</head>
+<body style="margin:0; height:100vh; display:flex; flex-direction: column;  ">
+    <header style="background-color: teal; text-align: center; padding: 30px; position: fixed;top:0;left:0;right:0;height:150px; z-index: 100;box-sizing: border-box;">
+        <h1 >All Html Tags</h1>
+   </header>
+    <div style="display: flex;flex: 1; flex-direction: column;">
+        <aside style="background-color: darkcyan ;width: 220px;  box-sizing: border-box; padding: 20px;position: fixed;top:150px;left:0;bottom:0;overflow-y: auto;">
+            <h3 style="text-decoration: none ;color:black;">Contents:</h3>
+            <div>
+                        <nav>
+                            <a href="#introduction">Introduction</a>
+                        </nav><br>
+                        <nav>
+                            <a href="#basictags"> Basic tags</a>
+                        </nav><br>
+                        <nav>
+                            <a href="#formattingtags"> Formatting Tags</a>
+                        </nav><br>
+                        <nav>
+                            <a href="#formsandinputtags"> Forms&Input Tags</a>
+                        </nav><br>
+                        <nav>
+                            <a href="#imagetags">Image Tags</a>
+                        </nav><br>
+                        <nav>
+                            <a href="#Audioandvideotags">Audio&video Tags</a>
+                        </nav> <br>
+                        <nav>
+                            <a href="#linktags">Link Tags</a>
+                        </nav>
+                        <br>
+                        <nav>
+                            <a href="#listtags">List Tags</a>
+                        </nav><br>
+                        <nav>
+                            <a href="#tabletags">Table Tags</a>
+                        </nav><br>
+                        <nav>
+                            <a href="#stylesandsemantictags">Styles&Semantic Tags</a>
+                        </nav><br>
+                        <nav>
+                            <a href="#metatags">Meta Tags</a>
+                        </nav><br>
+                        <nav>
+                            <a href="#programmingtags">Programming Tags</a>
+                        </nav>
+                    </div>
+                </aside>
+    
+    <main style="background-color: antiquewhite;padding: 20px;margin-left: 220px ;margin-top: 150px;box-sizing: border-box; flex:1">
+    <section  id="introduction">
+            <div >
+                <h1 style="text-decoration: underline;background-color: #0f766E" align="center">Introduction</h1><br><br><br>
+                <h3>What is HTML?</h3><br>
+                <ul style="margin-left: 20PX;list-style-type:square;">
+                    <li>HTML is the standard markup language for creating Web pages.</li>
+                    <li>HTML stands for Hyper Text Markup Language</li>
+                    <li>HTML describes the structure of a Web page</li>
+                    <li>HTML consists of a series of elements</li>
+                    <li>HTML elements tell the browser how to display the content</li>
+                    <li>HTML elements label pieces of content such as "this is a heading", "this is a paragraph", "this is a link", etc.</li>      
+                </ul><br><br>
+                <h3>What is HTML Element?</h3><br>
+                    <ul style="margin-left: 20PX;list-style-type:square;">
+                        <li>An HTML element is defined by a start tag, some content, and an end tag:</li><br>
+
+                        <li>&lt;tagname &gt; Content goes here... &lt;/tagname&gt;</li><br>
+                        <li>The HTML element is everything from the start tag to the end tag:</li><br>
+
+                        <li>&lt;h1&gt;My First Heading&lt;/h1&gt;</li><br>
+                        <li>&lt;p&gt;My first paragraph.&lt;/p&gt;</li>
+                    </ul>
+                <h3>HTML Page Structure:</h3>
+                    <h3>Structure</h3>
+                        <pre><code>
+                            &lt;!DOCTYPE html&gt;
+                            &lt;html&gt;
+                                &lt;head&gt;
+                                    &lt;title&gt;Page Title&lt;/title&gt;
+                                &lt;/head&gt;
+                                &lt;body&gt;
+                                    &lt;h1&gt;My First Heading&lt;/h1&gt;
+                                    &lt;p&gt;My first paragraph.&lt;/p&gt;
+                                &lt;/body&gt;
+                            &lt;/html&gt;
+                        </code></pre></div></section>
+        <section id="basictags" >
+            <div >
+                <h1 style="text-decoration: underline;background-color: #0F766E" align="center">Basic Tags</h1><br><br><br>
+                <table  align="center" border="1" width="800px"height="500px" style="padding: 20px;background-color: #0F2A44,Text:White;">
+                  <thead>
+                      <tr >
+                        <th>Tags</th>
+                        <th>Description</th>
+                        <th>Syntax/Example</th>
+                        <th>Output</th>
+                    </tr>
+                  </thead>
+                    <tbody>
+                        <tr   style="background-color: #FFFFFF;">
+                        <th><h4>&lt;!-- --&gt;</h4>
+                        </th><td>Specifies a comment. Comments are annotations within the code that are note displayed in the browser window.</td>
+                        <td>&lt;!--this is comment --&gt</td>
+                        <td align="center">--Nothing displays--</td>
+                    </tr>
+                    <tr>
+                        <th>&lt;!DOCTYPE&gt;</th>
+                        <td>Specifies the document type. This is the initial declaration required for the specification of document type and html version.</td>
+                        <td>&lt;!DOCTYPE html&gt;</td>
+                        <td>--tells the browser,it is HTML document --</td>
+                    </tr>
+                    <tr   style="background-color: #FFFFFF;">
+                        <th>&lt;html&gt;</th>
+                        <td>The html tags are the container that contains all the other HTML tags. It consist of opening and closing angle brackets surrounding a tag name.</td>
+                        <td>&lt;html&gt;......&lt;/html&gt;</td>
+                        <td>whole page displays</td>
+                    </tr>
+                    <tr>
+                        <th>head</th>
+                        <td>Specifies information about the document. Html &lt;head&gt; is a tag specifies as a metadata container.</td>
+                        <td>&lt;head&gt;....&lt;/head&gt;</td>
+                        <td align="centre">--No output,Only inside Info--</td>
+                    </tr>
+                    <tr   style="background-color: #FFFFFF;">
+                        <th>&lt;title&gt;</th>
+                        <td>Specifies the document title. &lt;title&gt; is placed within the &lt;head&gt;specifies the concise and descriptive label that appears in the browser's title bar or tab when the webpage is opened.</td>
+                        <td>&lt;title&gt;My first page&lt;/title&gt;</td>
+                        <td>My first page</td>
+                    </tr>
+                    <tr>
+                        <th>&lt;body&gt;</th>
+                        <td>Specifies the body element. The HTML &lt;body&gt; tag serves as the container for all visible content within a webpage.</td>
+                        <td>&lt;body&gt;Main content here&lt;/body&gt;</td>
+                        <td>Main content here</td>
+                    </tr>
+                    <tr   style="background-color: #FFFFFF;">
+                        <th>&lt;h1 to h6&gt;</th>
+                        <td>Specifies header 1 to header 6. It represents the main title or headline of a section or the entire page</td>
+                        <td>&lt;h1&gt;Main heading&lt;/h1&gt;</td>
+                        <td>Main heading</td>
+                    </tr>
+                    <tr>
+                        <th>&lt;p &gt;</th>
+                        <td>Specifies a paragraph. This tag serves as a container for blocks of text and content specifying the web page.</td>
+                        <td>&lt;p&gt;This is a paragraph&lt;/p&gt;</td>
+                        <td>This is a paragraph</td>
+                    </tr >
+                    <tr   style="background-color: #FFFFFF;">
+                        <th>&lt;br&gt;</th>
+                        <td>Inserts a single line break. It's a self-closing element used to create a forced line break within text content.</td>
+                        <td>1.firstline&lt;br&gt;2.second line</td>
+                        <td>firstline<br>secondline</td>
+                    </tr>
+                    <tr>
+                        <th>&lt;hr&gt;</th>
+                        <td>Specifies a horizontal rule. It is a self-closing element used to insert a thematic break or divider within a webpage's content.</td>
+                        <td>&lt;p&gt;para1&lt;/p&gt;&lt;hr&gt;&lt;p&gt;para2&lt;/p&gt;</td>
+                        <td>para1<hr>para2</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+        <section id="formattingtags">
+            <div style="background-color: antiquewhite">
+                <h1 style="text-decoration: underline;background-color: #0f766E" align="center">Formatting Tags</h1><br><br><br>
+                <table align="center" border="1" width="800px"height="500px" style="padding: 20px;">
+                    <thead>
+                      <tr >
+                        <th>Tags</th>
+                        <th>Description</th>
+                        <th>Syntax/Example</th>
+                        <th>Output</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                        <tr style="background-color: #FFFFFF;">
+                        <th><h4>&lt;abbr&gt;</h4>
+                        </th><td>Specifies an abbreviation. It provides a semantic and accessible way to identify and explain their meanings.</td>
+                        <td>&lt;abbr title="World Health Organization"&gt;WHO&lt;/abbr&gt;</td>
+                        <td ><abbr title="World Health Organization">WHO</abbr></td>
+                    </tr>
+                    <tr>
+                        <th>&lt;address&gt;</th>
+                        <td>Specifies an address element. The &lt;address&gt;tag provides a semantic way to structure contact information or the author's detail within a document.</td>
+                        <td>&lt;address&gt;vizag,India&lt;/address&gt;</td>
+                        <td><address>vizag,India</address></td>
+                    </tr>
+                    <tr style="background-color: #FFFFFF;">
+                        <th>&lt;bdi&gt;</th>
+                        <td>Represents text that must be isolated from its surrounding for bidirectional text formatting. It allows embedding a span of text with a different, or unknown, directionality</td>
+                        <td>&lt;bdi&gt;john&lt;/address&gt;</td>
+                        <td><bdi>john</bdi></td>
+                    </tr>
+                    <tr >
+                        <th>&lt;bdo&gt;</th>
+                        <td>Specifies the direction of text display. IT is a markup element used to specify the direction of text within a document.</td>
+                        <td>&lt;bdo dir=rtl&gt;john&lt;/bdo&gt;</td>
+                        <td><bdo dir=rtl>john<bdo></td>
+                    </tr>
+                    <tr style="background-color: #FFFFFF;">
+                        <th>&lt;blockquote&gt;</th>
+                        <td>Specifies a long quotation. It is a structural element used to identify and visually separate quoted content within a webpage.</td>
+                         <td>&lt;blockquote&gt;This is a quote&lt;blockquote/&gt;</td>
+                        <td><blockquote>This is a quote</blockquote></td>
+                    </tr>
+                    <tr >
+                        <th>&lt;cite&gt;</th>
+                        <td>Specifies a citation. It is a semantic element used to mark up the title of a creative work, such as a book, article, song, or movie, that is referenced within a document.</td>
+                        <td>&lt;cite&gt;Harry potter&lt;/cite&gt;</td>
+                        <td><cite>Harry potter</cite></td>
+                    </tr>
+                    <tr style="background-color: #FFFFFF;">
+                        <th>&lt;code&gt;</th>
+                        <td>Specifies computer code text. The HTML &lt;code&gt; tag is a semantic element used to mark up sections of text that represent computer code within a document.</td>
+                        <td>&lt;code&gt;print("hi")&lt;/code&gt;</td>
+                        <td><code>print("hi")</code></td>
+                    </tr>
+                    <tr>
+                        <th>&lt;del&gt;</th>
+                        <td>Specifies a paragraph. This tag serves as a container for blocks of text and content specifying the web page.</td>
+                        <td>&lt;del&gt;oldprice&lt;/del&gt;</td>
+                        <td><del>oldprice</del></td>
+                    </tr>
+                    <tr style="background-color: #FFFFFF;">
+                        <th>&lt;dfn&gt;</th>
+                        <td>Specifies a definition term. It is typically used within &lt;dl&gt; elements along with &lt;dt&gt; and &lt;dd&gt; tags</td>
+                        <td>&lt;dfn&gt;HTML&lt;/dfn&gt;</td>
+                        <td><dfn>HTML</dfn></td>
+                    </tr>
+                    <tr>
+                        <th>&lt;em&gt;</th>
+                        <td>Specifies emphasized text.The &lt;em&gt;tag in HTML is used to emphasize text, typically by rendering it in italics.</td>
+                        <td>&lt;em&gt;Important&lt;/em&gt;</td>
+                        <td><em>Important</em></td>
+                    </tr>
+                    <tr style="background-color: #FFFFFF;">
+                        <th>&lt;i&gt;</th>
+                        <td>Specifies italic text. The &lt;i&gt; tag in HTML is used to apply italic formatting to text, primarily for presentational purposes.</td>
+                        <td>&lt;i&gt;Italic text&lt;/i&gt;</td>
+                        <td><i>Italic text</i></td>
+                    </tr>
+                    <tr>
+                        <th>&lt;ins&gt;</th>
+                        <td>Specifies inserted text. The &lt;ins&gt; tag in HTML is used to mark up text that has been inserted into a document.</td>
+                        <td>&lt;ins&gt;New text&lt;/ins&gt;</td>
+                        <td><ins>New text</ins></td>
+                    </tr style="background-color: #FFFFFF;">
+                    <tr>
+                        <th>&lt;kbd&gt;</th>
+                        <td>Specifies keyboard text. The &lt;kbd&gt; tag in HTML is used to indicate text that represents user input or keyboard input</td>
+                        <td>&lt;kbd&gt;ctrl+c&lt;/kbd&gt;</td>
+                        <td><kbd>ctrl+c</kbd></td>
+                    </tr>
+                    <tr>
+                        <th>&lt;mark&gt;</th>
+                        <td>Specifies a text highlighted for reference purposes, that is for its relevance in another context.</td>
+                        <td>&lt;mark&gt;important&lt;/mark&gt;</td>
+                        <td><mark>Important</mark></td>
+                    </tr>
+                    <tr style="background-color: #FFFFFF;">
+                        <th>&lt;meter&gt;</th>
+                        <td>The &lt;meter&gt;tag in HTML is used to represent a measurement within a predefined range.</td>
+                        <td>&lt;meter value=0.6&gt;60%&lt;/meter&gt;</td>
+                        <td><meter value="0.6">60%</meter></td>
+                    </tr>
+                    <tr>
+                        <th>&lt;pre&gt;</th>
+                        <td>The &lt;pre&gt; tag in HTML is used to define preformatted text, which is displayed exactly as it appears in the HTML code.</td>
+                        <td>&lt;pre&gt;hello    world&lt;/pre&gt;</td>
+                        <td><pre>hello  world</pre></td>
+                    </tr>
+                    <tr style="background-color: #FFFFFF;">
+                        <th>&lt;progress&gt;</th>
+                        <td>The &lt;progress&gt; tag in HTML is used to represent the progress of a task or the completion status of an operation.</td>
+                        <td>&lt;progress value="70" max="100"&gt;&lt;/progress&gt;</td>
+                        <td><progress value="70" max="100"></progress></td>
+                    </tr>
+                    <tr>
+                        <th>&lt;q&gt;</th>
+                        <td>The &lt;q&gt; tag in HTML is used to indicate short inline quotations within a paragraph or text.</td>
+                        <td>&lt;q&gt;This is a quote&lt;/q&gt;</td>
+                        <td><q>This is a quote</q></td>
+                    </tr>
+                    <tr style="background-color: #FFFFFF;">
+                        <th>&lt;rp&gt;</th>
+                        <td>Specifies to show browsers that do not support the ruby element.</td>
+                        <td>&lt;ruby&gt;Han&lt;rp&gt; (&lt;rp&gt;&lt;rt&gt;han&lt;/rt&gt;&lt;rp&gt;)&lt;/rp&gt;&lt;/ruby&gt;</td>
+                        <td><ruby>Han<rp>(</rp><rt>han</rt><rp>)</rp></ruby></td>
+                    </tr>
+                    <tr>
+                        <th>&lt;rt&gt;</th>
+                        <td>The &lt;rt&gt; tag in HTML is used to define the text component of a ruby annotation</td>
+                        <td>&lt;ruby&gt;Han&lt;rt&gt;han&lt;/rt&gt;&lt;/ruby&gt;</td>
+                        <td><ruby>Han<rt>han</rt></ruby></td>
+                    </tr>
+                    <tr style="background-color: #FFFFFF;">
+                        <th>&lt;ruby&gt;</th>
+                        <td>Specifies an ruby annotation. This tag is typically used in conjunction with &lt;rt&gt; and &lt;rp&gt; tags.</td>
+                        <td>&lt;ruby&gt;Han&lt;rt&gt;han&lt;/rt&gt;&lt;/ruby&gt;</td>
+                        <td><ruby>Han<rt>han</rt></ruby></td>
+                    </tr>
+                    <tr>
+                        <th>&lt;s&gt;</th>
+                        <td>It is used to render text with a strike through. The &lt;s&gt; tag specifies text that is no longer correct, accurate, or relevant</td>
+                        <td>&lt;s&gt;old price&lt;/s&gt;</td>
+                        <td><s>old price</s></td>
+                    </tr>
+                    <tr style="background-color: #FFFFFF;">
+                        <th>&lt;samp&gt;</th>
+                        <td>It is used to enclose the inline text that represents the sample output from a computer program or a script.</td>
+                        <td>&lt;samp&gt;sample output&lt;/samp&gt;</td>
+                        <td><samp>sample output</samp></td>
+                    </tr>
+                    <tr>
+                        <th>&lt;small&gt;</th>
+                        <td>The &lt;small&gt; tag in HTML is used to indicate smaller text within a document.</td>
+                        <td>&lt;small&gt;TEXT&lt;/small&gt;</td>
+                        <td><small>TEXT</small></td>
+                    </tr>
+                    <tr style="background-color: #FFFFFF;">
+                        <th>&lt;strong&gt;</th>
+                        <td>The &lt;strong&gt; tag in HTML is used to indicate smaller text within a document.</td>
+                        <td>&lt;strong&gt;text&lt;/strong&gt;</td>
+                        <td><strong>text</strong></td>
+                    </tr>
+                    <tr>
+                        <th>&lt;sub&gt;</th>
+                        <td>The &lt;sub&gt; tag in HTML is used to define subscripted text within a document.</td>
+                        <td>H&lt;sub&gt;2&lt;/sub&gt;O</td>
+                        <td>H<sub>2</sub>O</td>
+                    </tr>
+                    <tr style="background-color: #FFFFFF;">
+                        <th>&lt;sup&gt;</th>
+                        <td>The &lt;sup&gt; tag in HTML is used to define subscripted text within a document.</td>
+                        <td>x&lt;sup&gt;2&lt;/sup&gt;y</td>
+                        <td>x <sup>2</sup>y</td>
+                    </tr>
+                    <tr>
+                        <th>&lt;template&gt;</th>
+                        <td>It is a mechanism for holding some client-side content hidden from the user when the page loads.</td>
+                        <td>&lt;template&gt;&lt;p&gt;hidden text&lt;/p&gt;&lt;/template&gt;</td>
+                        <td><template><p>hidden text</p></template>--hides the info--</td>
+                    </tr>
+                    <tr style="background-color: #FFFFFF;">
+                        <th>&lt;time&gt;</th>
+                        <td>The &lt;time&gt; tag in HTML is used to represent a specific time or date within a document.</td>
+                        <td>&lt;time&gt;10:00 AM&lt;/time&gt;</td>
+                        <td><time>10:00 AM</time></td>
+                    </tr>
+                    <tr>
+                        <th>&lt;var&gt;</th>
+                        <td>The &lt;var&gt; tag in Html represents the name of a variable in a mathematical expression or a programming context.</td>
+                        <td>&lt;var&gt;x&lt;/var&gt;+&lt;var&gt;y&lt;/var&gt;</td>
+                        <td><var>x</var>+<var>y</var></td>
+                    </tr>
+                    <tr style="background-color: #FFFFFF;">
+                        <th>&lt;wbr&gt;</th>
+                        <td>Indicates a potential word break point within a &lt;nobr&gt; section.</td>
+                        <td>super&lt;wbr&gt;cali&lt;wbr&gt;fragilistic</td>
+                        <td>super<wbr>cali<wbr>fragilistic</td>
+                    </tr>
+                    <tr>
+                        <th>&lt;b&gt;</th>
+                        <td>It is used to highlight the text and specify the bold text.</td>
+                        <td>&lt;b&gt;bold text&lt;/b&gt;</td>
+                        <td><b>bold text</b></td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+        <section id="formsandinputtags">
+            <div style="background-color: antiquewhite"><h1 style=" padding: 20px; text-decoration: underline;background-color: #0f766E" align="center">Forms & Input Tags</h1><br><br><br>
+                <table align="center" border="1" width="800px"height="500px" style="padding: 20px;">
+                    <thead>
+                      <tr >
+                        <th>Tags</th>
+                        <th>Description</th>
+                        <th>Syntax/Example</th>
+                        <th>Output</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                        <tr style="background-color: #FFFFFF;">
+                            <th>&lt;form&gt;</th>
+                            <td>Specifies form within a document which is commonly used in collecting contact information, conducting surveys, and enabling user comments.</td>
+                            <td>&lt;form&gt;form here&lt;/form&gt;</td>
+                            <td><form>form here</form></td>
+                        </tr>
+                        <tr>
+                            <th>&lt;input&gt;</th>
+                            <td>&lt;input&gt; tag is used to specify input field within a document and used to create interactive controls within web based forms.</td>
+                            <td>&lt;input type="text" placeholder="Enter Name"&gt;</td>
+                            <td><input type="text" placeholder="Enter Name"></td>
+                        </tr>
+                        <tr style="background-color: #FFFFFF;">
+                            <th>&lt;textarea&gt;</th>
+                            <td>&lt;textarea&gt; tag is used to specify textarea within a document or multi-line text input control within an HTML form.</td>
+                            <td>&lt;textarea &gt;type here&lt;/textarea&gt;</td>
+                            <td><textarea>type here</textarea></td>
+                        </tr>
+                        <tr>
+                            <th>&lt;button&gt;</th>
+                            <td>Html &lt;button&gt; tag is used to insert button element within an HTML form</td>
+                            <td>&lt;button&gt;click me&lt;/button&gt;</td>
+                            <td><button>click me</button></td>
+                        </tr>
+                        <tr style="background-color: #FFFFFF;">
+                            <th>&lt;select&gt;</th>
+                            <td>&lt;select&gt; tag is used in HTML forms and provides a menu of choices that users can select from.</td>
+                            <td>&lt;select&gt;&lt;option&gt;Vizag&lt;/option&gt;&lt;option&gt;HYD&lt;/option&gt;&lt;/select&gt;</td>
+                            <td><select><option>vizag</option><option>HYD</option></select></td>
+                        </tr>
+                        <tr>
+                            <th>&lt;optgroup&gt;</th>
+                            <td>The &lt;optgroup&gt; tag in HTML is used to group related options within a &lt;select&gt; element (which represents a drop-down list).</td>
+                            <td>&lt;select&gt;&lt;optgroup label="cities"&gt;&lt;option&gt;Vizag&lt;/option&gt;&lt;/optgroup&gt;&lt;/select&gt;</td>
+                            <td><select><optgroup label="cities"><option>vizag</option><option>banglore</option></optgroup></select></td>
+                        </tr>
+                        <tr style="background-color: #FFFFFF;">
+                            <th>&lt;option&gt;</th>
+                            <td>&lt;option&gt; tag is used to specify options within an Html &lt;select&gt; tag by creating selectable options within a dropdown list.</td>
+                            <td>&lt;option&gt;vizag&lt;/option&gt;</td>
+                            <td><select><option>vizag</option></select></td>
+                        </tr>
+                        <tr>
+                            <th>&lt;label&gt;</th>
+                            <td>Specifies a label for a form control and serves as a caption for an item in a user interface</td>
+                            <td>&lt;label&gt;Name:&lt;/label&gt;</td>
+                            <td><label>Name:</label></td>
+                        </tr>
+                        <tr style="background-color: #FFFFFF;">
+                            <th>&lt;fieldset&gt;</th>
+                            <td>Html&lt;fieldset&gt;tag used to group form controls (such as input fields, checkboxes, and radio buttons) together.</td>
+                            <td>&lt;fieldset&gt;&lt;;legend&gt;Details&lt;/legend&gt;&lt;input&gt;&lt;/fieldset&gt;</td>
+                            <td><fieldset><legend>Details<input></legend></fieldset></td>
+                        </tr>
+                        <tr>
+                            <th>&lt;legend&gt;</th>
+                            <td>Html &lt;legend&gt; tag is used to specify title in a HTML &lt;fieldset&gt; tag.</td>
+                            <td>&lt;fieldset&gt;f&lt;legend&gt;Details&lt;/legend&gt;&lt;/feildset&gt;</td>
+                            <td><fieldset><legend>Details</legend></fieldset></td>
+                        </tr>
+                        <tr style="background-color: #FFFFFF;">
+                            <th>&lt;datalist&gt;</th>
+                            <td>The &lt;datalist&gt; tag in HTML specifies a list of pre-defined options for an &lt;input&gt; element.</td>
+                            <td>&lt;input list="city"&gt;&lt;datalist id="city"&gt;&lt;option&gt;vizag&lt;/option&gt;&lt;datalist&gt;</td>
+                            <td><input list="city"><datalist id="city"><option>vizag</option><option>hyd</option></datalist></td>
+                        </tr>
+                        <tr>
+                            <th>&lt;output&gt;</th>
+                            <td>The &lt;output&gt; tag is used to Specify the result of a calculation within HTML form tag.</td>
+                            <td>&lt;output&gt;result: 10&lt;/output&gt;</td>
+                            <td><output>result: 10</output></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+        <section id="imagetags" >
+            <div style="background-color: antiquewhite">
+                <h1 style="text-decoration: underline;background-color: #0f766E;padding: 5px;" align="center" >Image Tags</h1><br><br><br>
+                <table align="center" border="1" width="100%"height="500px" style="padding: 20px;table-layout: fixed;word-break:break-all;">
+                    <thead>
+                      <tr >
+                        <th>Tags</th>
+                        <th>Description</th>
+                        <th>Syntax/Example</th>
+                        <th>Output</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                        <tr style="background-color: #FFFFFF;">
+                            <th>&lt;img&gt;</th>
+                            <td>The &lt;img&gt; tag is used to specify image within a Html document.</td>
+                            <td>&lt;img src="https://via.placeholder.com/100"alt="photo"width="100"&gt;</td>
+                            <td><img src="https://via.placeholder.com/100"alt="photo"width="100"></td>
+                        </tr>
+                        <tr>
+                            <th>&lt;map&gt;</th>
+                            <td>The &lt;map&gt; tag in HTML is used to define an image map and and visually appealing interfaces by dividing an image into multiple clickable areas .</td>
+                            <td>&lt;img usemap="#mymap"&gt;&lt;map name="mymap"&gt;&lt;area&&gt;&lt;/map&gt;</td>
+                            <td>--No visible output -image with clickable areas--</td>
+                        </tr>
+                        <tr style="background-color: #FFFFFF;">
+                            <th>&lt;area&gt;</th>
+                            <td>The &lt;area&gt; tag in HTML is used within an &lt;map&gt; element to define clickable regions in an image map.</td>
+                            <td>&lt;area shape="rect" coords="0,0,50,50" href="link.html"&gt;</td>
+                            <td>--No visible output -Clickable region in image--</td>
+                        </tr>
+                        <tr>
+                            <th>&lt;canvas&gt;</th>
+                            <td>The &lt;canvas&gt; tag in HTML is used to define an area on a webpage where graphics, animations, or visual elements can be dynamically rendered using JavaScript.></td>
+                            <td>&lt;canvas width="100" height="50" style="border:1px solid red"&gt;&lt;/canvas&gt; </td>
+                            <td><canvas width="100" height="50" style="border:1px solid red"></canvas></td>
+                        </tr>
+                        <tr style="background-color: #FFFFFF;">
+                            <th>&lt;figcaption&gt;</th>
+                            <td>The &lt;figcaption&gt; tag in HTML is used to provide a caption or description for a &lt;figure&gt; element and allows developers to add descriptive text with an image, illustration, diagram, video, or other multimedia content.</td>
+                            <td>&lt;figure&gt;&lt;img src="https://via.placeholder.com/100"&gt;&lt;figcaption&gt;image&lt;/figcaption&gt;</td>
+                            <td><figure><img src="https://via.placeholder.com/100"><figcaption>image</figcaption></figure></td>
+                        </tr>
+                        <tr>
+                            <th>&lt;picture&gt;</th>
+                            <td>Picture permits the specification of multiple images that are intended to more accurately fill the browser viewport</td>
+                            <td>&lt;picture&gt;&lt;img src="https://via.placeholder.com/100"&gt;&lt;/picture&gt;</td>
+                            <td><picture><img src="https://via.placeholder.com/100"></picture></td>
+                        </tr>
+                        <tr style="background-color: #FFFFFF;">
+                            <th>&lt;figure&gt;</th>
+                            <td>The &lt;figure&gt; tag Specifies self-contained content such as images, illustrations, diagrams within a Html document..</td>
+                            <td>&lt;figure&gt;&lt;img src="https://via.placeholder.com/100"&gt;&lt;figcaption&gt;Caption&lt;/figcaption&gt;&lt;/figure&gt;</td>
+                            <td><figure><img src="https://via.placeholder.com/100"><figcaption>Caption</figcaption></figure></td>
+                        </tr>
+                        <tr>
+                            <th>&lt;svg&gt;</th>
+                            <td>The &lt;svg&gt; tag in HTML is used to append Scalable Vector Graphics (SVG) directly into a webpage. It is a modular language used to describe visuals.</td>
+                            <td>&lt;svg width="100"height="100"&gt;&lt;circle&gt;cx="50"cy="50"r="40" fill="red"&gt;&lt;/circle&gt;&lt;/svg&gt;</td>
+                            <td><svg width="100" height="100"><circle  cx="60" cy="60" r="40" fill="red"></circle></svg></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            </section>
+            <section id="Audioandvideotags" >
+            <div style="background-color: antiquewhite">
+                <h1 style="text-decoration: underline;background-color: #0f766E" align="center">Audio &Video Tags</h1><br><br><br>
+                <table align="center" border="1" width="800px"height="500px" style="padding: 20px;">
+                    <thead>
+                      <tr >
+                        <th>Tags</th>
+                        <th>Description</th>
+                        <th>Syntax/Example</th>
+                        <th>Output</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                        <tr style="background-color: #FFFFFF;">
+                            <th>&lt;audio&gt;</th>
+                            <td>The &lt;audio&gt; tag is used to insert sound content in an HTML document, such as music or other audio streams.</td>
+                            <td>&lt;audio controls&gt;&lt;source src="song.mp3"&gt;&lt;/audio&gt;</td>
+                            <td><audio controls><source src="song.mp3"></audio></td>
+                        </tr>
+                        <tr>
+                            <th>&lt;source&gt;</th>
+                            <td>Specifies a media resources for media elements, defined inside video or audio elements.</td>
+                            <td>&lt;audio controls&gt;&lt;source src="song.mp3"&gt;&lt;/audio&gt;</td>
+                            <td>--no output-gives file to audion or video--</td>
+                        </tr>
+                        <tr style="background-color: #FFFFFF;">
+                            <th>&lt;track&gt;</th>
+                            <td>The &lt;track&gt; tag is used to specify text tracks for multimedia elements such as <audio> and <video> tags.</td>
+                            <td>&lt;trcak src="subtititles.vtt"kind="subtitles" srclang="en" label="english"&gt;</td>
+                            <td>--no visible output-subtitles appear on video</td>
+                        </tr>
+                        <tr>
+                            <th>&lt;video&gt;</th>
+                            <td>HTML &lt;video&gt; tag is used to insert video content in an HTML document, such as movie clips or other video streams. Specifies a text tracks used in media players.</td>
+                            <td>&lt;video controls width="200"&gt;&lt;source src="movie.mp4"&gt;&lt;/video&gt;</td>
+                            <td><video controls width="200"><source src="movie.mp4"></video></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            </section>
+            <section id="linktags" >
+            <div style="background-color: antiquewhite">
+                <h1 style="text-decoration: underline;background-color: #0f766E" align="center">Link Tags</h1><br><br><br>
+                <table align="center" border="1" width="800px"height="500px" style="padding: 20px;">
+                    <thead>
+                      <tr >
+                        <th>Tags</th>
+                        <th>Description</th>
+                        <th>Syntax/Example</th>
+                        <th>Output</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                        <tr style="background-color: #FFFFFF;">
+                            <th>&lt;a&gt;</th>
+                            <td>Specifies an anchor. The HTML &lt;a&gt; tag creates hyperlinks within a HTML document.</td>
+                            <td>&lt;a href="https://academy.vihanga.co.in"&gt;Vihanga&lt;/a&gt;</td>
+                            <td><a href="https://academy.vihanga.co.in">Vihanga</a></td>
+                        </tr>
+                        <tr>
+                            <th>&lt;link&gt;</th>
+                            <td>HTML &lt;link&gt; tag is used to link external resource within a HTML document.</td>
+                            <td>&lt;link rel="stylesheet"href="style.css"&gt;</td>
+                            <td><link rel="stylesheet"href="style.css">page leads to css file..which is in head</td>
+                        </tr>
+                        <tr  style="background-color: #FFFFFF;">
+                            <th>&lt;nav&gt;</th>
+                            <td>HTML &lt;nav&gt; tag is used to Specify a section that contains only navigation links.</td>
+                            <td>&lt;nav&gt;&lt;a href="#basictags"&gt;Basic Tags&lt;/a&gt;&lt;/nav&gt;</td>
+                            <td><nav><a href="#basictags">Basictags</a></nav></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            </section>
+            <section id="listtags" >
+            <div style="background-color: antiquewhite">
+                <h1 style="text-decoration: underline;background-color: #0f766E" align="center">List Tags</h1><br><br><br>
+                <table align="center" border="1" width="800px"height="500px" style="padding: 20px;">
+                    <thead>
+                      <tr >
+                        <th>Tags</th>
+                        <th>Description</th>
+                        <th>Syntax/Example</th>
+                        <th>Output</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                        <tr style="background-color: #FFFFFF;">
+                            <th>&lt;ul&gt;</th>
+                            <td>HTML &lt;ul&gt; tag Specifies an unordered list within a Html document. It is used to group to collection of items without any specific numerical order.</td>
+                            <td>&lt;ul&gt;&lt;li&gt;Apple&lt;/li&gt;&lt;li&gt;Mango&lt;/li&gt;&lt;/ul&gt;</td>
+                            <td><ul><li>Apple</li><li>mango</li></ul></td>
+                        </tr>
+                        <tr>
+                            <th>&lt;ol&gt;</th>
+                            <td>HTML &lt;ol&gt; tag Specifies an ordered list within a Html document. It is used to group to collection of items in a specific numerical order.</td>
+                            <td>&lt;ol&gt;&lt;li&gt;Apple&lt;/li&gt;&lt;li&gt;Mango&lt;/li&gt;&lt;/ol&gt;</td>
+                            <td><ol><li>Apple</li><li>mango</li></ol></td>
+                        </tr>
+                        <tr style="background-color: #FFFFFF;">
+                            <th>&lt;li&gt;</th>
+                            <td>HTML &lt;li&gt; is used to Specify a list item within a HTML document. It plays an important role in creating both ordered and unordered lists</td>
+                            <td>&lt;ul&gt;&lt;li&gt;Apple&lt;/li&gt;&lt;/ul&gt;</td>
+                            <td><ul><li>Apple</li></ul></td>
+                        </tr>
+                        <tr>
+                            <th>&lt;dl&gt;</th>
+                            <td>HTML &lt;dt&gt; tag is used to Specify a definition list within a HTML document and serves a way to organize them.</td>
+                            <td>&lt;dl&gt;&lt;dt&gt;HTML&lt;/dt&gt;&lt;dd&gt;Markup Language&lt;/dd&gt;&lt;/dl&gt;</td>
+                            <td><dl><dt>HTML</dt><dd>Markup Language</dd></dl></td>
+                        </tr>
+                        <tr style="background-color: #FFFFFF;">
+                            <th>&lt;dt&gt;</th>
+                            <td>The &lt;dt&gt; tag is used to specify a term within a description or definition list.</td>
+                            <td>&lt;dl&gt;&lt;dt&gt;HTML&lt;/dt&gt;&lt;dd&gt;Markup Language&lt;/dd&gt;&lt;/dl&gt;</td>
+                            <td><dl><dt>HTML</dt><dd>Markup Language</dd></dl></td>
+                        </tr>
+                        <tr>
+                            <th>&lt;dd&gt;</th>
+                            <td>HTML &lt;dd&gt; tag plays a crucial role in Specifying a definition description within a description list .</td>
+                            <td>&lt;dl&gt;&lt;dt&gt;HTML&lt;/dt&gt;&lt;dd&gt;Markup Language&lt;/dd&gt;&lt;/dl&gt;</td>
+                            <td><dl><dt>HTML</dt><dd>Markup Language</dd></dl></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            </section>
+             <section id="tabletags" >
+            <div style="background-color:antiquewhite;">
+                <h1 style="text-decoration: underline;background-color: #0f766E" align="center">Table Tags</h1><br>
+
+                    <div style="background-color: #FFFFFF;">
+                            <p   ><b>Tags:</b>   &lt;table&gt </p>
+                            <p style="background-color: antiquewhite"><b>Description:</b>Specify a table within a HTML document in an organized and presentable Manner.</p>
+                            <p   ><b>Syntax/Example:</b>
+                                <pre><code>
+                                    &lt;table border="1"&gt;
+                                        &lt;tr&gt;
+                                            &lt;td&gt;hi&lt;/td&gt;
+                                            &lt;td&gt;1&lt;/td&gt;
+                                        &lt;/tr&gt;
+                                        &lt;tr&gt;
+                                            &lt;td&gt;hello&lt;/td&gt;
+                                            &lt;td&gt;2&lt;/td&gt;
+                                        &lt;/tr&gt;
+                                    &lt;/table&gt;
+                                </code></pre></p>
+                            <p  style="background-color: antiquewhite"><b>Output:</b><table  border="1"><tr><td>hi</td><td>1</td></tr><tr><td>hello</td><td>2</td></tr></table></p>
+                        </div>
+                        <div style="background-color: #FFFFFF;">
+                            <p ><b>Tag:</b>&lt;caption&gt;</p>
+                            <p  style="background-color: antiquewhite"><b>Description:</b>Specify a table caption within a HTML document.</p>
+                             <p ><b>Syntax/Example:</b>
+                               <pre  ><code>
+                                
+                                &lt;table border="1" &gt;
+                                    &lt;caption&gt;Mytable&lt;/caption&gt;
+                                    &lt;tr&gt;
+                                        &lt;td&gt;data&lt;/td&gt;
+                                    &lt;/tr&gt;
+                                &lt;/table&gt;
+                               </code></pre>
+                            </p>
+                            <p  style="background-color: antiquewhite"><b>Output:</b><table border="1"><caption>Mytable</caption><tr><td>data</td></tr></table></p>
+                        </div>
+                        <div style="background-color: #FFFFFF;" >
+                            <p ><b>Tag:</b>&lt;th&gt;</p>
+                            <p  style="background-color: antiquewhite;"><b>Description:</b>Specify a table heading within a HTML &lt;table&gt; tag .</p>
+                            <p  ><b>Syntax/Example:</b><br>
+                                <pre><code>
+                                    &lt;table border="1" &gt;
+                                        &lt;tr&gt;
+                                            &lt;th&gt;heading&lt;/th&gt;
+                                        &lt;/tr&gt;
+                                        &lt;tr&gt;
+                                            &lt;td&gt;1&lt;/td&gt;
+                                        &lt;/tr&gt;
+                                    &lt;/table&gt;
+                                </code></pre></p>
+                            <p  style="background-color: antiquewhite;"><b>Output:</b><table border="1" ><tr><th>heading</th></tr><tr><td>1</td></tr></table></p>
+                        </div>
+                        <div style="background-color: #FFFFFF;">
+                            <p  ><b>Tag:</b>&lt;tr&gt;</p>
+                            <p style="background-color: antiquewhite;"><b>Description:</b>Specify a table row within a HTML &lt;table&gt;.</p>
+                            <p ><b>Syntax/Example:</b>
+                                <pre><code>
+                                    &lt;table border="1"&gt;
+                                        &lt;tr&gt;<
+                                            &lt;td&gt;row1&lt;/td&gt;
+                                        &lt;/tr&gt;
+                                        &lt;tr&gt;
+                                            &lt;td&gt;row2&lt;/td&gt;
+                                        &lt;/tr&gt;
+                                    &lt;/table&gt;
+                                </code></pre></p>
+                            <p style="background-color: antiquewhite;"><b>Output:</b><table border="1"><tr><td>row1</td></tr><tr><td>row2</td></tr></table></p>
+                        </div>
+                        <div  style="background-color: #FFFFFF;">
+                            <p ><b>Tag:</b>&lt;td&gt;</p>
+                            <p style="background-color: antiquewhite;"><b>Desripyion:</b>Specify a table cell within a HTML &lt;table&gt;.</p>
+                            <p ><b>Syntax/Example:</b>
+                                <pre><code>
+                                    &lt;table border="1"&gt;
+                                        &lt;tr&gt;
+                                            &lt;td&gt;data&lt;td&gt;
+                                            &lt;td&gt;data&lt;td&gt;
+                                        &lt;/tr&gt;
+                                    &lt;/table&gt;
+                                </code></pre></p>
+                            <p style="background-color: antiquewhite;"><table border="1"><tr><td>data1</td><td>data2</td></tr></table></p>
+                        </div>
+                        <div style="background-color: #FFFFFF;">
+                            <p ><b>Tag:</b>&lt;thead&gt;</p>
+                            <p style="background-color: antiquewhite;"><b>Description:</b>Specify a table heading within a HTML &lt;table&gt; and used to group header content within an HTML table.</p>
+                            <p ><b>Syntax.Example:</b>
+                            <pre><code>
+                                &lt; table border="1"&gt;
+                                    &lt;tr&gt;
+                                        &lt;td&gt;1&lt;/td&gt;
+                                    &lt;/tr&gt;
+                                  &lt;thead&gt;
+                                    &lt;tr&gt;
+                                      &lt;th&gt;Head&lt;/th&gt;
+                                    &lt;/tr&gt;
+                                  &lt;/thead&gt;
+                                &lt;/table&gt;
+                            </code></pre></p>
+                            <p style="background-color: antiquewhite;"><b>Output:</b><table border="1"><tr><td>1</td></tr><thead><tr><th>Head</th></tr></thead></table></p>
+                        </div>
+                        <div style="background-color: #FFFFFF;" >
+                            <p ><b>Tag:</b>&lt;tbody&gt;<br></p>
+                            <p style="background-color: antiquewhite;"><b>Description</b>Specify a table body within a HTML &lt;table&gt;.</p>
+                            <p ><b>Syntax/Example:</b><pre><code>
+                                &lt;table border="1"&gt;
+                                    &lt;tfoot&gt;
+                                        &lt;tr&gt;
+                                            &lt;td&gt;1&lt;/td&gt;
+                                            &lt;td&gt;2&lt;/td&gt;
+                                            &lt;td&gt;3&lt;/td&gt;
+                                        &lt;/tr&gt;
+                                    &lt;/tfoot&gt;
+                                    &lt;tbody&gt;
+                                        &lt;tr&gt;
+                                            &lt;td&gt;body&lt;/td&gt;
+                                            &lt;td&gt;body&lt;/td&gt;
+                                            &lt;td&gt;body&lt;/td&gt;
+                                        &lt;/tr&gt;
+                                    &lt;/tbody&gt;
+                                &lt;/table&gt;
+                            </code></pre></p>
+                            <p style="background-color: antiquewhite;"><b>Output:</b><br><table border="1"><tfoot><tr><td>1</td><td>2</td><td>3</td></tr></tfoot><tbody><tr><td>body</td><td>body</td><td>body</td></tr></tbody></table></p>
+                    </div>
+                        <div style="background-color: #FFFFFF;">
+                            <p ><b>Tag:</b>&lt;tfoot&gt;</p>
+                            <p style="background-color: antiquewhite;"><b>Description:</b>Specify a table footer within a HTML table and used to group footer content within an HTML table.</p>
+                            <p ><b>Syntax/Example:</b><pre><code>
+                                &lt;table border="1"&gt;
+                                    &lt;tfoot&gt;
+                                        &lt;tr&gt;
+                                            &lt;td&gt;Footer&lt;/td&gt;
+                                        &lt;/tr&gt;
+                                    &lt;/tfoot&gt;
+                                    &lt;tr&gt;
+                                        &lt;td&gt;p&lt;/td&gt;
+                                    &lt;/tr&gt;
+                                &lt;/table&gt;
+                            </code></pre></p>
+                            <p style="background-color: antiquewhite;"><b>Output:</b><table border="1"><tfoot><tr><td>Footer</td></tr></tfoot><tr><td>p</td></tr></table></p>
+                    </div>
+                        <div style="background-color: #FFFFFF;" >
+                            <p ><b>Tag:</b>&lt;col&gt;</p>
+                            <p style="background-color: antiquewhite;"><b>Description:</b>Specify attributes for table columns. The &lt;col&gt; element allows you to apply styles to entire columns.</p>
+                            <p ><b>Syntax/Example:</b><pre><code>
+                                &lt;table border="1"&gt;
+                                    &lt;colgroup&gt;&lt;col style="background:red"&gt;&lt;/colgroup&gt;
+                                        &lt;tr&gt;
+                                            &lt;td&gt;HI&lt;/td&gt;
+                                        &lt;/tr&gt;
+                                        &lt;tr&gt;
+                                            &lt;td&gt;Hello&lt;/td&gt;
+                                        &lt;/tr&gt;
+                                    &lt;/table&gt;
+                            </code></pre></p>
+                            <p style=" background-color: antiquewhite;"><b>Output:</b><table border="1"><colgroup><col style="background: red;"><tr><td>HI</td></tr><tr><td>Hello</td></tr></colgroup>colgroup></table></p>
+                        </div>
+                        <div style="background-color: #FFFFFF;">
+                            <p ><b>Tag:</b>&lt;colgroup&gt;</p>
+                            <p style="background-color: antiquewhite;"><b>Description:</b>Specify groups of table columns. The &lt;colgroup&gt; tag must appear as a child of a &lt;table&gt; element.</p>
+                            <p ><b>Syntax/Example:</b><pre><code>
+                                &lt;table border="1"&gt;
+                                    &lt;colgroup&gt;&lt;col span="2" style="background:yellow"&gt;&lt;/colgroup&gt;
+                                    &lt;tr&gt;
+                                        &lt;td&gt;A&lt;/td&gt;
+                                        &lt;td&gt;B&lt;/td&gt;
+                                    &lt;/tr&gt;
+                                &lt;/table&gt;
+                            </code></pre></p>
+                            <p style="background-color: antiquewhite;" ><b>Output:</b><table border="1"><colgroup><col span="2" style="background-color: yellow;"></colgroup><tr><td>A</td><td>B</td></tr><tr><td>c</td><td>d</td></tr></table></p>
+                            </div>
+                                
+           </div>             
+        </section>  
+            <section id="stylesandsemantictags" >
+            <div style="background-color:antiquewhite;">
+                <h1 style="text-decoration: underline;background-color: #0f766E" align="center">Styles &Semantic Tags</h1><br><br><br>
+                <table align="center" border="1" width="800px"height="500px" style="padding: 20px;">
+                    <thead>
+                      <tr >
+                        <th>Tags</th>
+                        <th>Description</th>
+                        <th>Syntax/Example</th>
+                        <th>Output</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                        <tr style="background-color: #FFFFFF;">
+                            <th>&lt;style&gt;</th>
+                            <td>HTML &lt;style&gt;tag defines CSS (Cascading Style Sheets) for document styling. This tags are used to define the presentation style of elements within a web page</td>
+                            <td>&lt p style="color:red"&gt;Hello&lt;/p&gt;</td>
+                            <td><p style="color:red">Hello</p></td>
+                        </tr>
+                        <tr>
+                            <th>&lt;div&gt;</th>
+                            <td>HTML &lt;div&gt; tag is a fundamental building block for structuring web pages and is used to defines a division or section in an HTML document.</td>
+                            <td>&lt;div&gt;This is a div &lt;/div&gt;</td>
+                            <td><div>This is a div</div></td>
+                        </tr>
+                        <tr style="background-color: #FFFFFF;">
+                            <th>&lt;span&gt;</th>
+                            <td>HTML &lt;span&gt; tag is an inline container for inline elements and content used to mark up a part of text or a section within a document.</td>
+                            <td>Hello &lt;span style="color:red"&gt;Red&lt;/span&gt;World</td>
+                            <td>Hello<span style="color: red;">Red</span>world</td>
+                        </tr>
+                        <tr>
+                            <th>&lt;header&gt;</th>
+                            <td>Specify a header for a document or section. It is a semantic element and contain introductory content and navigational elements within a web page.</td>
+                            <td>&lt;header&gt;header of my website&lt;/header&gt;</td>
+                            <td><header>header of my website(displays at top of the website)</header></td>
+                        </tr>
+                        <tr style="background-color: #FFFFFF;">
+                            <th>&lt;footer&gt;</th>
+                            <td>Specify a footer for a document or section. It is a semantic element used to define the footer section of a webpage.</td>
+                            <td>&lt;footer&gt;Footer of my website&lt;/&gt;</td>
+                            <td><footer>Footer of my website; Copyright 2026(displays at bottom of website)</footer></td>
+                        </tr>
+                        <tr>
+                            <th>&lt;main&gt;</th>
+                            <td>Specifies the main or important content in the document. There is only one &lt;main&gt; element in the document.</td>
+                            <td>&lt;main&gt;Main content&lt;/main&gt;</td>
+                            <td><main>Main content(displays the main information in middle/body of the website)</main></td>
+                        </tr>
+                        <tr style="background-color: #FFFFFF;">
+                            <th>&lt;section&gt;</th>
+                            <td>Specify a section within a document. The HTML &lt;section&gt; tag adds a well organized sections within a document.</td>
+                            <td>&lt;section&gt;Section content&lt;/section&gt;</td>
+                            <td><section>Section content(groups the similar content section wise)</section></td>
+                        </tr>
+                        <tr>
+                            <th>&lt;article&gt;</th>
+                            <td>Specify an article within a HTML document. It is a semantic element used to define a self-contained piece of content</td>
+                            <td>&lt;article&gt;My Article&lt;/article&gt;</td>
+                            <td><article>My Article(stand-alone content here)</article></td>
+                        </tr>
+                        <tr style="background-color: #FFFFFF;">
+                            <th>&lt;aside&gt;</th>
+                            <td>Specifies some content loosely related to the page content. If it is removed, the remaining content still makes sense.</td>
+                            <td>&lt;aside&gt;side info&lt;/aside&gt;</td>
+                            <td><aside>side info(displays at side)</aside></td>
+                        </tr>
+                        <tr>
+                            <th>&lt;details&gt;</th>
+                            <td>It is used to create a disclosure widget that contains some information, and is visible when the widget is toggled to the "open" state.</td>
+                            <td>&lt;details&gt;&lt;summary&gt;Click Me&lt;/summary&gt;Hidden info&lt;details&gt;</td>
+                            <td><details><summary>Click Me</summary>Hidden info</details></td>
+                        <tr style="background-color: #FFFFFF;">
+                            <th>&lt;dialog&gt;</th>
+                            <td>Specify a dialog box or window within a HTML document.</td>
+                            <td>&lt;dialog open&gt;Hello!&lt;dialog&gt;</td>
+                            <td>Hello!(a small box pops up or hidden)</td>
+                        </tr>
+                        <tr>
+                            <th>&lt;summary&gt;</th>
+                            <td>Specify a summary, caption, or legend for a given &lt;details&gt;.</td>
+                            <td>&lt;details&gt;&lt;summary&gt;Click Me&lt;/summary&gt;Hidden&lt;/details</td>
+                            <td><details><summary>Click Me</summary>Hidden</details></td>
+                        </tr>
+                        <tr style="background-color: #FFFFFF;">
+                            <th>&lt;data&gt;</th>
+                            <td>The HTML data tag is used to link the given piece of content with the machine-readable translation.</td>
+                            <td>&lt;data value="100"&gt;100 Apples&lt;/data&gt;</td>
+                            <td><data value="100">100 Apples</data></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            </section>
+            <section id="metatags" >
+            <div style="background-color:antiquewhite;">
+                <h1 style="text-decoration: underline;background-color: #0f766E" align="center">Meta Tags</h1><br><br><br>
+                <table align="center" border="1" width="800px"height="500px" style="padding: 20px;">
+                    <thead>
+                      <tr >
+                        <th>Tags</th>
+                        <th>Description</th>
+                        <th>Syntax/Example</th>
+                        <th>Output</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                        <tr style="background-color: #FFFFFF;">
+                            <th>&lt;meta&gt;</th>
+                            <td>Specify meta data of an html document which is not displayed on the page.</td>
+                            <td>&lt;meta charset="UTF-8"&gt;</td>
+                            <td>--No visible output-Metadata in head--</td>
+                        </tr>
+                        <tr>
+                            <th>&lt;base&gt;</th>
+                            <td>Specify a base URL for all the links in a page. The &lt;base&gt; tag is typically placed within the &lt;head&gt; section of an HTML document.</td>
+                            <td>&lt;base href="https://example.com/"&gt;</td>
+                            <td>--No visible output- sets URL for all visible links</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            </section>
+            <section id="programmingtags" >
+            <div style="background-color:antiquewhite;">
+                <h1 style="text-decoration: underline;background-color: #0f766E" align="center">Programming Tags</h1><br><br><br>
+                <table align="center" border="1" width="800px"height="500px" style="padding: 20px;">
+                    <thead>
+                      <tr >
+                        <th>Tags</th>
+                        <th>Description</th>
+                        <th>Syntax/Example</th>
+                        <th>Output</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                        <tr style="background-color: #FFFFFF;">
+                            <th>&lt;script&gt;</th>
+                            <td>Specify a script within a HTML document and used to embed client-side scripting languages.</td>
+                            <td>&lt;script&gt;alert("hi")&lt;/script&gt;</td>
+                            <td>shows pop up hi</td>
+                        </tr>
+                        <tr>
+                            
+                            <th>&lt;noscript&gt;</th>
+                            <td>Specify a noscript section within a HTML document.</td>
+                            <td>&lt;noscript&gt;JavaScript is OFF&lt;/noscript&gt;</td>
+                            <td>JavaScript is OFF</td>
+                        </tr>
+                        <tr style="background-color: #FFFFFF;">
+                            <th>&lt;embed&gt;</th>
+                            <td>Specify a container for an external (non-HTML) application.</td>
+                            <td>&lt;embed src="file.pdf"width="100"height="100"&gt;</td>
+                            <td>shows the pdf</td>
+                             </tr>
+                        <tr>
+                            <th>&lt;object&gt;</th>
+                            <td>Specify an embedded object within a HTML document.</td>
+                            <td>&lt;object data="file.pdf" width="100" height="100"&gt;&lt;/object&gt;</td>
+                            <td>shows the pdf file</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            </section>
+        </main>
+   </div>
+</body>
+</html>
